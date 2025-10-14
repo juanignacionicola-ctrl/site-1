@@ -1,0 +1,26 @@
+h1{
+	color: #5a2a6e;
+}
+body{
+	background-color: #fdf0d5;
+	background-image: url(bkg.png);
+
+}
+.redParagraph{
+	color: #ff0000;
+}
+p{
+	color: #00f;
+}
+h3{
+	color: #fff;
+	font-family: Verdana;
+	text-align: center;
+}
+img{
+	border-radius: 25px;
+}
+img:hover{
+	border-radius: 30px;
+	opacity: 0.85;
+}
